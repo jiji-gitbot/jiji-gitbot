@@ -1,7 +1,9 @@
 ## 👋 About
 
-個人開発で Web サービスやデスクトップ向けツールを制作・運営しています。  
-Indie developer building web apps and desktop tools.
+**BF Studio** として、個人開発で Web サービスやデスクトップ向けツールを制作・運営しています。  
+Indie developer (**BF Studio**) building web apps and desktop tools.
+
+- 📝 **note（開発・紹介記事）**: https://note.com/bfsapp
 
 ---
 
