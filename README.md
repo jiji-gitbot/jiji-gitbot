@@ -1,7 +1,7 @@
 ## 👋 About
 
-**BF Studio** として、個人開発で Web サービスやデスクトップ向けツールを制作・運営しています。  
-Indie developer (**BF Studio**) building web apps and desktop tools.
+**BF Studio** として、Web サービスやデスクトップ向けツールを制作・運営しています。  
+**BF Studio** builds and operates web apps and desktop tools.
 
 - 📝 **note（開発・紹介記事）**: https://note.com/bfsapp
 
@@ -9,7 +9,7 @@ Indie developer (**BF Studio**) building web apps and desktop tools.
 
 ## 📺 VDemo（ぶいでも）
 
-VTuber・バーチャルライバー等の YouTube ライブ配信をまとめてチェックできる配信状況ナビサイトを開発・運営しています。  
+VTuber・バーチャルライバー等の YouTube ライブ配信をまとめてチェックできる配信状況ナビサイト **VDemo** を開発・運営しています。  
 グループ所属から個人勢まで横断して、いま配信中の枠・配信予定・終了アーカイブを一覧で確認できます。
 
 - 🌐 **サイトトップ**: https://vdemo.bfsapp.net/
@@ -27,7 +27,7 @@ VTuber・バーチャルライバー等の YouTube ライブ配信をまとめ�
 
 ## 📺 VDemo (English)
 
-**VDemo** is a registration-free YouTube Live stream navigator for VTubers and virtual creators, covering both agency and indie channels.
+**VDemo** is a registration-free YouTube Live stream navigator for VTubers and virtual creators, covering both agency-affiliated and independent channels.
 
 - 🌐 **Website (EN)**: https://vdemo.bfsapp.net/en/
 - 📖 **Guide (EN)**: https://vdemo.bfsapp.net/en/about
