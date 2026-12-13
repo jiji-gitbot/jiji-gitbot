@@ -15,7 +15,8 @@ VTuber・バーチャルライバー等の YouTube ライブ配信をまとめ�
 - 🌐 **サイトトップ**: https://vdemo.bfsapp.net/
 - 🔴 **ライブ配信中の一覧**: https://vdemo.bfsapp.net/live
 - 📖 **機能・使い方ガイド**: https://vdemo.bfsapp.net/about
-
+- 📝 **紹介記事 (note)**: https://note.com/bfsapp/n/n46e2b94b1b24
+- 
 ### 主な特徴
 - **アカウント登録不要**: 開いてすぐに一覧閲覧・お気に入り（最大 1,000 件）・ブラウザ通知を利用可能
 - **一覧のまま視聴者数推移を確認**: 待機人数から本編の推移・ピークまでページ遷移なしで表示（アーカイブはピーク位置から YouTube 再生に対応）
@@ -30,7 +31,8 @@ VTuber・バーチャルライバー等の YouTube ライブ配信をまとめ�
 
 - 🌐 **Website (EN)**: https://vdemo.bfsapp.net/en/
 - 📖 **Guide (EN)**: https://vdemo.bfsapp.net/en/about
-
+- 📝 **Overview Article (note, JA)**: https://note.com/bfsapp/n/n46e2b94b1b24
+- 
 ### Highlights
 - **No sign-up required**: Browse live, scheduled, and ended streams right away with automatic updates and browser-stored favorites.
 - **Inline viewer trend graphs**: Inspect pre-stream waiting counts, live viewer trends, and peak moments directly from the list.
